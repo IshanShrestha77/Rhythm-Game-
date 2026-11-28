@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://c2rpfcojh8psh"]
+
+[ext_resource type="Script" uid="uid://cqo76s02gh15d" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://ds78sk78iq2ou" path="res://conductor.gd" id="1_ig7tw"]
+[ext_resource type="AudioStream" uid="uid://d231t5qh1fy1o" path="res://John Chamling Rai - K Garu (Acoustic Version) #johnchamling #kgaru #johnandthelocals.mp3" id="2_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=2018948882]
+script = ExtResource("1_0xm2m")
+
+[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=126146665]
+stream = ExtResource("2_h2yge")
+autoplay = true
+script = ExtResource("1_ig7tw")
+
+[node name="PauseButton" type="Button" parent="." unique_id=1621917973]
+offset_left = 29.0
+offset_top = 204.0
+offset_right = 180.0
+offset_bottom = 279.0
+text = "Pause"
+
+[node name="RestartButton" type="Button" parent="." unique_id=109430341]
+offset_left = 28.0
+offset_top = 380.0
+offset_right = 190.0
+offset_bottom = 458.0
+text = "Restart"
+
+[node name="MenuButton" type="Button" parent="." unique_id=390324957]
+offset_left = 27.0
+offset_top = 286.0
+offset_right = 191.0
+offset_bottom = 377.0
+text = "Menu"

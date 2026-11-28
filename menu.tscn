@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://u87mkso30r4o"]
+
+[ext_resource type="Script" uid="uid://ci5ytd6vab3vp" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="VideoStream" uid="uid://bt26w3cvy8pmw" path="res://1128.ogv" id="2_ouk20"]
+
+[node name="Control" type="Control" unique_id=1170989174]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lti8b")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1615731526]
+layout_mode = 0
+offset_top = -1.0
+offset_right = 1280.0
+offset_bottom = 719.0
+stream = ExtResource("2_ouk20")
+autoplay = true
+expand = true
+loop = true
+
+[node name="Label" type="Label" parent="." unique_id=1327567996]
+layout_mode = 0
+offset_left = 125.0
+offset_top = 319.0
+offset_right = 658.0
+offset_bottom = 386.0
+theme_override_font_sizes/font_size = 48
+text = "John Rai Rhythm Game"
+
+[node name="PlayButton" type="Button" parent="." unique_id=102724386]
+layout_mode = 0
+offset_left = 187.0
+offset_top = 391.0
+offset_right = 531.0
+offset_bottom = 518.0
+theme_override_font_sizes/font_size = 36
+text = "Play Game"
+
+[node name="MuteButton" type="Button" parent="." unique_id=330657985]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 634.0
+offset_right = 169.0
+offset_bottom = 678.0
+text = "Mute"
+
+[node name="VolumeSlider" type="HSlider" parent="." unique_id=1213727689]
+layout_mode = 0
+offset_left = 182.0
+offset_top = 647.0
+offset_right = 301.0
+offset_bottom = 663.0
+max_value = 1.0
+step = 0.01
+value = 1.0
